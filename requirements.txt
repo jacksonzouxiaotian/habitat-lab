@@ -1,0 +1,10 @@
+# Synthetic environment experiments (no Habitat required)
+numpy>=1.24
+gymnasium>=0.26
+stable-baselines3>=2.0
+matplotlib>=3.7
+
+# Habitat HM3D experiments (optional — requires habitat-sim)
+# Install from: https://github.com/facebookresearch/habitat-lab
+# habitat-lab>=0.3.3
+# habitat-baselines>=0.3.3

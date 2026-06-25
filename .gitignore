@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+dist/
+build/
+.eggs/
+outputs/
+tb/
+*.log
+data/
+data_old/
+video_dir/
+ros2_ws/
+*.pth
+*.gz
